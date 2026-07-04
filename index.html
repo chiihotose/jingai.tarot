@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>水晶玉婦人の小部屋</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <div class="avatar" aria-label="水晶玉婦人">
+        <div class="crystal"></div>
+        <div class="neck"></div>
+        <div class="dress"></div>
+      </div>
+
+      <div class="title">
+        <p class="eyebrow">Jingai Avatar Oracle</p>
+        <h1>水晶玉婦人の小部屋</h1>
+        <p>水晶に映るのは、未来ではなく、あなたの心の奥にある小さな声。</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <label for="theme">何について聞きますか？</label>
+      <select id="theme">
+        <option value="today">今日のメッセージ</option>
+        <option value="work">仕事</option>
+        <option value="love">恋愛・人間関係</option>
+        <option value="money">お金</option>
+        <option value="life">人生の流れ</option>
+      </select>
+
+      <label for="question">相談したいことを一言でどうぞ</label>
+      <textarea id="question" rows="4" placeholder="例：今の仕事を続けるべき？"></textarea>
+
+      <button id="drawBtn">水晶玉婦人に聞く</button>
+    </section>
+
+    <section id="result" class="result hidden">
+      <p class="small">今日現れたカード</p>
+      <h2 id="cardName"></h2>
+      <div class="message" id="message"></div>
+      <button id="againBtn" class="secondary">もう一度聞く</button>
+    </section>
+
+    <footer>
+      <p>※これはエンタメ・自己対話用のメッセージです。大切な決断は現実の情報もあわせて考えてください。</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
